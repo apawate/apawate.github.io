@@ -1,4 +1,26 @@
-# Robotics
+# Projects
+
+### Water Skipper
+
+![The Water Skipper moving in the iRobotics fishtank on ECE 395's demo day.](https://apawate.github.io/waterskipper.jpg)
+
+The Water Skipper is an aquatic mobile lab that can collect and store water quality data. Using a pair of propellers, it's also able to move across a body of water and track multiple different data points as it moves. I built the prototype shown above with [Maya Cheshire](https://www.linkedin.com/in/mayacheshire/) (with whom I also collaborated on Tipsy, shown further below) in UIUC's ECE 395 class, which is a really cool class that's basically Senior Design without any of the bureaucratic fussing. 
+
+The Skipper has four onboard sensors: a pH sensor, a turbidity sensor, a water conductivity sensor and a temperature sensor. They are all connected to an STM32 microprocessor, which converts the sensor data into human-readable units and writes it to an SD card. A separate subsystem similar to that used in an RC car allows it to move and turn.
+
+This past semester, we focused on getting the robot to perform its most basic functionalities, and we succeeded in doing so. Having proven its success as a data-gathering device, though, we now turn to the next logical step: how can this data be put to practical use? By tracking the concentration of pollutants in a given body of water and drifting towards the areas that report the highest values, our robot has the potential to reliably locate sources of pollution in nearly any watershed, no matter how remote. All it needs, really, is a GPS sensor to be able to perform this task. Stay tuned to this page as I continue working on this exciting next step for the Water Skipper!
+
+[Take a look at our final report on the Water Skipper from ECE 395 in Fall 2026!](https://drive.google.com/file/d/1CK4Cuotj1oXko2JeOz_kmGdEcCOv889B/view?usp=sharing)
+
+### iRobotics
+
+![Me (far left) and the rest of the now-Junior Combots team at NHRL's June 2026 event.](https://apawate.github.io/juneNHRL.jpg)
+
+iRobotics bills itself as the largest robotics RSO at the U of I, which it is. However, that isn't exactly why I joined it. Among all the clubs that I visited as a freshman at Quad Day and later at E-Night, iRobotics's culture was by far the best. I also found out pretty quickly that they did combat robotics, which was really interesting to me and pretty much guaranteed my participation in the club.
+
+In iRobotics, each graduation class builds its own 30lb combat robot. For the past three years, I've had the privilege of working with some of the brightest minds in my cohort to build two such contraptions: [FSH](https://brettzone.nhrl.io/brettZone/v2/b/fsh) and ΛNGLRFSH. FSH uses a large vertical spinner to destroy opposing robots, while ΛNGLRFSH uses a spinning weapon attached to a swinging arm to do even more severe and localized damage.
+
+FSH's debut at Robobrawl 2025 was the best first-year showing of any iRobotics team in the history of the club! Since then, we've had mixed results, with our best finishes being the quarterfinals at NHRL and fifth place at Robobrawl. ΛNGLRFSH is still very much under development, but we will be running it alongside FSH at this year's Robobrawl. Speaking of...
 
 ### Robobrawl
 
