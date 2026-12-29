@@ -2,7 +2,7 @@
 
 ### Water Skipper
 
-![The Water Skipper moving in the iRobotics fishtank on ECE 395's demo day.](https://apawate.github.io/waterskipper.jpg)
+![The Water Skipper moving in the iRobotics fishtank on ECE 395's demo day.](https://apawate.github.io/waterskipper.jpg){:height="300"}
 
 The Water Skipper is an aquatic mobile lab that can collect and store water quality data. Using a pair of propellers, it's also able to move across a body of water and track multiple different data points as it moves. I built the prototype shown above with [Maya Cheshire](https://www.linkedin.com/in/mayacheshire/) (with whom I also collaborated on Tipsy, shown further below) in UIUC's ECE 395 class, which is a really cool class that's basically Senior Design without any of the bureaucratic fussing. 
 
