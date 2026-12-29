@@ -2,7 +2,7 @@
 
 ### Water Skipper
 
-![The Water Skipper moving in the iRobotics fishtank on ECE 395's demo day.](https://apawate.github.io/waterskipper.jpg){:height="300"}
+![The Water Skipper moving in the iRobotics fishtank on ECE 395's demo day.](https://apawate.github.io/waterskipper.jpg){:height="800"}
 
 The Water Skipper is an aquatic mobile lab that can collect and store water quality data. Using a pair of propellers, it's also able to move across a body of water and track multiple different data points as it moves. I built the prototype shown above with [Maya Cheshire](https://www.linkedin.com/in/mayacheshire/) (with whom I also collaborated on Tipsy, shown further below) in UIUC's ECE 395 class, which is a really cool class that's basically Senior Design without any of the bureaucratic fussing. 
 
@@ -14,7 +14,7 @@ This past semester, we focused on getting the robot to perform its most basic fu
 
 ### iRobotics
 
-![Me (far left) and the rest of the now-Junior Combots team at NHRL's June 2026 event.](https://apawate.github.io/juneNHRL.jpg)
+![Me (far left) and the rest of the now-Junior Combots team at NHRL's June 2026 event.](https://apawate.github.io/juneNHRL.jpg){:height="800"}
 
 iRobotics bills itself as the largest robotics RSO at the U of I, which it is. However, that isn't exactly why I joined it. Among all the clubs that I visited as a freshman at Quad Day and later at E-Night, iRobotics's culture was by far the best. I also found out pretty quickly that they did combat robotics, which was really interesting to me and pretty much guaranteed my participation in the club.
 
@@ -24,7 +24,7 @@ FSH's debut at Robobrawl 2025 was the best first-year showing of any iRobotics t
 
 ### Robobrawl
 
-![The iRobotics teams pose for a picture at Robobrawl 2025.](https://apawate.github.io/robobrawl.png)
+![The iRobotics teams pose for a picture at Robobrawl 2025.](https://apawate.github.io/robobrawl.png){:height="800"}
 
 Robobrawl is the largest 30lb combat robotics tournament in the world! It's been hosted for twelve years now on the campus of the University of Illinois Urbana-Champaign. Every spring, we invite hundreds of students and hobbyists from across the Midwest to bring their 3lb, 12lb and 30lb robots to our event, and they show up without fail each time. Our 2027 event is shaping up to be the best one yet, and you can find out more about it at [robobrawl.illinois.edu](https://robobrawl.illinois.edu)!.
 
@@ -34,7 +34,7 @@ Being president isn't all sunshine and roses, though. Robobrawl takes a massive 
 
 ### Tipsy
 
-![Tipsy after Robot Day 2025.](https://apawate.github.io/tipsy.jpg)
+![Tipsy after Robot Day 2025.](https://apawate.github.io/tipsy.jpg){:height="800"}
 
 "Tipsy" is the name of the one-pound antweight flipper robot that I'm currently working on with Maya Cheshire, also a student at the University of Illinois. It uses a 35kg servo for lifting purposes, along with a pair of Repeat Robotics Brushed MK2s for driving and a Malenki Nano HV to put everything together. We designed the robot in Fusion and printed it with PLA filament. There are many characteristics of Tipsy that we optimized when CADing; for example, all four sides are chamfered and low to the ground to deflect hits and make sure that we don't get karmic revenge in the form of someone flipping *us* over. We also implemented a dustpan-shaped flipper attachment to give the robot a wide catchment area, actuating the whole setup with a double-pivot mounted linkage. 
 
