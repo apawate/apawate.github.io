@@ -5,4 +5,4 @@
 ### [Clarinet Stuff](https://apawate.github.io/clarinet)
 ### [Cool Places](https://apawate.github.io/places)
 
-*This personal website was handwritten by Agastya Pawate, with no help whatsoever from generative AI.*
+*This personal website was handwritten by Agastya Pawate with no help whatsoever from generative AI.*
