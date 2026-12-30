@@ -32,6 +32,20 @@ I've been the president of Robobrawl since May 2026, when I was elected to it. T
 
 Being president isn't all sunshine and roses, though. Robobrawl takes a massive amount of time and energy to hold every year. Building the arena alone is a Herculean task that pretty much requires a few dozen people to commit the better part of a week in early April to manual labor. Planning logistics for hundreds of people from across the country -- and sometimes, the world -- is somehow even harder than that. And, of course, there's the perennial issue of safety; we haven't ever had any unsafe events occur at Robobrawl, but we've had to pour thousands of dollars into arena upgrades each year to ensure that our winning streak continues into perpetuity. In the end, though, those two days of absolute mayhem in April are well worth the struggle!
 
+## GEM E2 Autonomous Vehicle
+
+<video controls playsinline preload="metadata" style="max-width: 100%; height: auto;">
+        <source src="{{ 'obstacle484.mp4' | relative_url }}" type="video/mp4">
+</video>
+
+This is a project that I'd wanted to do for years. I even wrote about the class associated with the GEM E2, ECE 484, in my application essay to UIUC back in senior year of high school. At long last, I got to take part in it with two of my friends in Spring 2026!
+
+My main responsibility on the GEM was developing the obstacle detection algorithm for our car. I wanted to do this only using LiDAR, both as an added challenge for myself and as a way to see how feasible a LiDAR-only autonomous robot might be. LiDAR outputs distance values by default, so the initial version of the algorithm was pretty simple: I created a bounding box approximately the size of the lane about ten feet from the GEM's LiDAR sensor and had the car publish to a `stop` topic whenever an obstacle was found within that box.
+
+Soon, however, I realized that my algorithm wouldn't work very well on turns, especially if there were obstacles that lay just outside the turn. These obstacles would be impossible for the car to hit but would fall within its bounding box nonetheless, causing it to stop unnecessarily. To solve this, I had my obstacle detection code read the waypoints from my project partner's lane-following ROS topic. I then translated those waypoints to points in the LiDAR frame of reference and plotted a spline across them. Finally, I remade the bounding box such that it had curved edges fitted to either side of this spline. The result worked beautifully!
+
+Inspired by my experience working on the GEM, I applied to become a Course Assistant for ECE 484 in Fall 2026. The experience of being a 484 CA was almost as fun as the experience of taking the course itself; through countless hours at the Autonomy facility, I both got to relearn some of the autonomy knowledge I'd lost over the summer and teach that knowledge to other students. The best part, of course, was seeing their cars successfully navigate the course for the first time!
+
 ## Stepper MIDI
 
 <video controls playsinline preload="metadata" style="max-width: 100%; height: auto;">
