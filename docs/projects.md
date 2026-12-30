@@ -10,7 +10,7 @@ The Skipper has four onboard sensors: a pH sensor, a turbidity sensor, a water c
 
 This past semester, we focused on getting the robot to perform its most basic functionalities, and we succeeded in doing so. Having proven its success as a data-gathering device, though, we now turn to the next logical step: how can this data be put to practical use? By tracking the concentration of pollutants in a given body of water and drifting towards the areas that report the highest values, our robot has the potential to reliably locate sources of pollution in nearly any watershed, no matter how remote. All it needs, really, is a GPS sensor to be able to perform this task. Stay tuned to this page as I continue working on this exciting next step for the Water Skipper!
 
-[Take a look at our final report on the Water Skipper from ECE 395 in Fall 2026!](https://apawate.github.io/ECE395report.pdf)
+[Take a look at our final report on the Water Skipper from ECE 395 in Fall 2026!](https://apawate.github.io/ece395report.pdf)
 
 ## iRobotics
 
@@ -48,7 +48,7 @@ Parsing the MIDI files in C was not so simple. Each MIDI file starts with a head
 
 Ethan and I are now trying to port this project onto a smaller FPGA so that we can just kinda keep it around for fun. If that works out well, I'll post here about it! 
 
-[Read our final report from ECE 385 about the Stepper MIDI project!](https://apawate.github.io/ECE385report.pdf)
+[Read our final report from ECE 385 about the Stepper MIDI project!](https://apawate.github.io/ece385report.pdf)
 
 ## Tipsy
 
